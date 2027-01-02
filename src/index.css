@@ -1012,8 +1012,47 @@ html.dark button.tw-connected-wallet:hover:not(:disabled) {
   background-color: #1e293b !important;
 }
 
+button.tw-connect-wallet--switch-network {
+  background: rgb(244 63 94 / 0.08) !important;
+  color: #e11d48 !important;
+  border: 1px solid rgb(244 63 94 / 0.3) !important;
+  border-radius: 12px !important;
+  font-family: var(--font-sans) !important;
+  font-weight: 700 !important;
+  font-size: 0.875rem !important;
+  height: 40px !important;
+  min-width: auto !important;
+  padding: 0 16px !important;
+  white-space: nowrap !important;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05) !important;
+  user-select: none !important;
+  transition: transform 200ms, background-color 200ms, box-shadow 200ms, opacity 200ms !important;
+}
+
+button.tw-connect-wallet--switch-network:hover:not(:disabled) {
+  background-color: rgb(244 63 94 / 0.14) !important;
+}
+
+button.tw-connect-wallet--switch-network:active:not(:disabled) {
+  transform: scale(0.98) !important;
+}
+
+button.tw-connect-wallet--switch-network:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+
+html.dark button.tw-connect-wallet--switch-network {
+  color: #fda4af !important;
+}
+
+button.tw-connect-wallet--switch-network .tw-spinner circle {
+  stroke: currentColor !important;
+}
+
 @media (max-width: 639px) {
-  button.tw-connect-wallet {
+  button.tw-connect-wallet,
+  button.tw-connect-wallet--switch-network {
     padding: 0 12px !important;
     font-size: 0.8125rem !important;
   }
@@ -1025,7 +1064,8 @@ html.dark button.tw-connected-wallet:hover:not(:disabled) {
 }
 
 @media (max-width: 420px) {
-  button.tw-connect-wallet {
+  button.tw-connect-wallet,
+  button.tw-connect-wallet--switch-network {
     height: 36px !important;
     padding: 0 10px !important;
     font-size: 0.75rem !important;
@@ -1054,7 +1094,8 @@ html.dark button.tw-connected-wallet:hover:not(:disabled) {
 }
 
 @media (max-width: 379px) {
-  button.tw-connect-wallet {
+  button.tw-connect-wallet,
+  button.tw-connect-wallet--switch-network {
     height: 32px !important;
     padding: 0 8px !important;
     font-size: 0.6875rem !important;
